@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lakeday</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' https://api.open-meteo.com https://api.weather.gov https://api.github.com https://gist.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="A planner with a living lake. Finished habits put sails up, and the sky follows the real sun, moon and weather over Madison.">
+<meta name="theme-color" content="#e3edef" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0a1420" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lakeday">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"><nav id="nav" aria-label="Planner"><div class="l"></div></nav><main id="main"><section class="c"><h1>Opening your planner</h1></section></main></div>
+<nav id="tabs" aria-label="Main"></nav>
+<section id="focus" aria-label="Focus session" hidden><div id="flake"></div><div class="fbox"><div><p id="fwhat"></p><p id="ftime" role="timer"></p></div><div class="fbar"><div class="row mid" id="famb"></div><div class="row mid"><button type="button" class="btn q" data-do="fmin">Hide</button><button type="button" class="btn q" data-do="fplus">5 more minutes</button><button type="button" class="btn" id="fpause" data-do="fpause">Pause</button><button type="button" class="btn q" id="fend" data-do="fend">Finish now</button></div></div></div></section>
+<div id="foot"></div>
+<div id="tip" role="tooltip" hidden></div>
+<dialog id="dlg"></dialog>
+<script src="core.js"></script>
+<script src="sky.js"></script>
+<script src="art.js"></script>
+<script src="lake.js"></script>
+<script src="ui.js"></script>
+<script src="sync.js"></script>
+<script src="tools.js"></script>
+<script src="views.js"></script>
+<script src="more.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
